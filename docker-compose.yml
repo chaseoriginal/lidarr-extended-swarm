@@ -5,7 +5,7 @@ x-base:
 services:
   lidarr:
     restart: unless-stopped
-    image: linuxserver/lidarr:nightly-3.2.1.5196-ls225
+    image: linuxserver/lidarr:nightly-4.0.0.5260-ls232
     container_name: lidarr-extended-swarm_lidarr
     environment:
     - TZ=America/Chicago
